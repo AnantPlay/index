@@ -19,6 +19,14 @@
    "default": true
   },
   {
+   "id": "events",
+   "name": "Sports events",
+   "description": "Live and coming-up sports events, with the sites showing each one, updated every 30 minutes",
+   "type": "events",
+   "url": "https://raw.githubusercontent.com/AnantPlay/scraper/main/events.json",
+   "default": true
+  },
+  {
    "id": "title-links",
    "name": "Title links",
    "description": "Opens a movie, series or episode on its own page on supported sites",
