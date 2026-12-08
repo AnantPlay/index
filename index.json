@@ -74,6 +74,15 @@
    "url": "https://raw.githubusercontent.com/AnantPlay/sources/main/lists/6j9.m3u",
    "adult": true,
    "default": true
+  },
+  {
+   "id": "illbnm",
+   "name": "illbnm",
+   "description": "Asian adult channels, refreshed every 30 minutes",
+   "type": "playlist",
+   "url": "https://raw.githubusercontent.com/illbnm/iptv/Files/IPTV.m3u",
+   "adult": true,
+   "default": true
   }
  ]
 }
