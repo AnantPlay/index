@@ -44,6 +44,15 @@
    "default": true
   },
   {
+   "id": "oxax",
+   "name": "OX-AX live TV",
+   "description": "Adult TV channels, played from each channel's page",
+   "type": "playlist",
+   "url": "https://raw.githubusercontent.com/AnantPlay/sources/main/lists/oxax.m3u",
+   "adult": true,
+   "default": true
+  },
+  {
    "id": "adultiptv",
    "name": "adultiptv.net",
    "type": "playlist",
