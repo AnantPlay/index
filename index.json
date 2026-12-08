@@ -35,11 +35,11 @@
    "default": true
   },
   {
-   "id": "verified",
-   "name": "Verified",
-   "description": "Adult channels checked to play",
-   "type": "playlist",
-   "url": "https://raw.githubusercontent.com/AnantPlay/sources/main/lists/verified.m3u",
+   "id": "adult-sites",
+   "name": "Adult sites",
+   "description": "18+ sites shown on the 18+ tab: live adult TV channels",
+   "type": "sites",
+   "url": "https://raw.githubusercontent.com/AnantPlay/sources/main/adult-sites.json",
    "adult": true,
    "default": true
   },
@@ -52,44 +52,20 @@
    "default": true
   },
   {
-   "id": "izanami",
-   "name": "Izanami",
-   "type": "playlist",
-   "url": "https://raw.githubusercontent.com/AnantPlay/sources/main/lists/izanami.m3u",
-   "adult": true,
-   "default": true
-  },
-  {
-   "id": "adihashbcc",
-   "name": "AdihashBCC",
-   "type": "playlist",
-   "url": "https://raw.githubusercontent.com/AnantPlay/sources/main/lists/adihashbcc.m3u",
-   "adult": true,
-   "default": true
-  },
-  {
-   "id": "6j9",
-   "name": "6j9",
-   "type": "playlist",
-   "url": "https://raw.githubusercontent.com/AnantPlay/sources/main/lists/6j9.m3u",
-   "adult": true,
-   "default": true
-  },
-  {
-   "id": "illbnm",
-   "name": "illbnm",
-   "description": "Asian adult channels, refreshed every 30 minutes",
-   "type": "playlist",
-   "url": "https://raw.githubusercontent.com/illbnm/iptv/Files/IPTV.m3u",
-   "adult": true,
-   "default": true
-  },
-  {
    "id": "atsushi444",
-   "name": "atsushi444",
-   "description": "Adult videos and channels, refreshed daily",
+   "name": "atsushi444 videos",
+   "description": "Adult videos: uncensored and censored JAV, Asian, studio scenes, refreshed daily",
    "type": "playlist",
    "url": "https://raw.githubusercontent.com/atsushi444/iptv/main/adult.m3u",
+   "adult": true,
+   "default": true
+  },
+  {
+   "id": "atsushi444-labels",
+   "name": "atsushi444 JAV labels",
+   "description": "Japanese adult films by label (Dahlia, Botan, Veronica, Magnolia), with covers",
+   "type": "playlist",
+   "url": "https://raw.githubusercontent.com/atsushi444/iptv/main/adult2.m3u",
    "adult": true,
    "default": true
   }
