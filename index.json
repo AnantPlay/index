@@ -83,6 +83,15 @@
    "url": "https://raw.githubusercontent.com/illbnm/iptv/Files/IPTV.m3u",
    "adult": true,
    "default": true
+  },
+  {
+   "id": "atsushi444",
+   "name": "atsushi444",
+   "description": "Adult videos and channels, refreshed daily",
+   "type": "playlist",
+   "url": "https://raw.githubusercontent.com/atsushi444/iptv/main/adult.m3u",
+   "adult": true,
+   "default": true
   }
  ]
 }
