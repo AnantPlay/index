@@ -1,5 +1,6 @@
 {
  "name": "AnantPlay index",
+ "scripts": "https://raw.githubusercontent.com/AnantPlay/scripts/main/",
  "sources": [
   {
    "id": "sites",
